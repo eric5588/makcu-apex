@@ -1,0 +1,6 @@
+{
+    "jitter_interval": 0.014,
+    "hipfire_sens": 2.9,
+    "ads_sens": 1.0,
+    "fine_tune_offset": -1
+}
